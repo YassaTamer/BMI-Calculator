@@ -1,16 +1,58 @@
-# bmi
+# 🧮 BMI Calculator
 
-A new Flutter project.
+A simple and interactive **BMI (Body Mass Index) Calculator App** built with **Flutter**.  
+This project helps users calculate their BMI based on their **weight, height, age, and gender**, and provides a clear BMI category with a modern and clean UI.  
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 📱 Features
+- Gender selection with a clean UI (Male/Female).  
+- Interactive **slider** for height adjustment.  
+- Increment/Decrement buttons for **weight** and **age**.  
+- Instant **BMI calculation** with a single tap.  
+- Visual **BMI range bar** to understand where the result falls.  
+- Shows BMI **value**, **category**, and user info (Weight, Height, Age, Gender).  
+- Clean and reusable Flutter widgets.  
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🎯 Purpose
+This project was created as a **training exercise** to:  
+- Practice building a complete Flutter app from scratch.  
+- Improve **state management** with `StatefulWidget`.  
+- Use **reusable widgets** (CustomButton, GenderWidget, InfoItem, BMIRangeBar).  
+- Apply clean UI/UX design principles.  
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 🛠️ Tech Stack
+- **Flutter**  
+- **Dart**  
+
+---
+
+## 📂 Project Structure
+lib/
+ ┣ constant/
+ ┃ ┗ colors.dart        # Centralized app colors
+ ┣ pages/
+ ┃ ┣ genderPage.dart    # Gender selection screen
+ ┃ ┣ informationPage.dart # Input height, weight, age
+ ┃ ┗ resultPage.dart    # Show BMI result and category
+ ┣ widgets/
+ ┃ ┣ bmi_range_bar.dart # Custom BMI visual bar
+ ┃ ┣ custom_botton.dart # Reusable green button
+ ┃ ┣ gender_widget.dart # Gender selection card
+ ┃ ┗ info_item.dart     # Small info column (Weight, Height, etc.)
+ ┗ main.dart            # Entry point
+
+
+
+
+
+
+
+---
+
+## 🔗 Connect
+- [LinkedIn Profile](https://www.linkedin.com/in/yassa-shahat-1aa382206/)  
