@@ -32,6 +32,7 @@ This project was created as a **training exercise** to:
 ---
 
 ## 📂 Project Structure
+```plaintext
 lib/
  ┣ constant/
  ┃ ┗ colors.dart        # Centralized app colors
@@ -45,7 +46,6 @@ lib/
  ┃ ┣ gender_widget.dart # Gender selection card
  ┃ ┗ info_item.dart     # Small info column (Weight, Height, etc.)
  ┗ main.dart            # Entry point
-
 
 
 
